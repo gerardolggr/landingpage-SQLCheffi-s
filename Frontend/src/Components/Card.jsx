@@ -39,4 +39,6 @@ function Card() {
   );
 }
 
+function CardBody() {}
+
 export default Card;
