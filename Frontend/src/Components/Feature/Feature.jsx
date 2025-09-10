@@ -1,5 +1,6 @@
 import React from "react";
-import Banner from "./assets/Banner.png"; // Importa la imagen
+import Banner from "./Banner.png"; // Importa la imagen correctamente
+// ...existing code...
 
 function Feature() {
   return (
