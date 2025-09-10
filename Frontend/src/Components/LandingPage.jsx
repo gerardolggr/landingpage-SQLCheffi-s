@@ -13,7 +13,18 @@ function LandingPage() {
       <Header></Header>
       <Feature></Feature>
       <Community></Community>
-      <Card></Card>
+      <Card
+        title="Más alla de la sintaxis"
+        text="El juego enseña este cambio de paradigma a través de una narrativa tangible."
+      ></Card>
+      <Card
+        title="Aprendizaje activo"
+        text="El juego ofrece un entorno de codificación integrado y estable, para que puedas enfocarte 100% en el aprendizaje."
+      ></Card>
+      <Card
+        title="La narrativa es la clave"
+        text="Resuelve un problema del mundo real en el restaurante de gatos, como encontrar todos los ingredientes con menos de 10 unidades en stock."
+      ></Card>
       <GameWorld></GameWorld>
       <Vision></Vision>
       <Footer></Footer>
