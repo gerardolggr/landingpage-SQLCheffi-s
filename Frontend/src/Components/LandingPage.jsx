@@ -1,5 +1,5 @@
 import React from "react";
-import Header from "./Header";
+import Header from "./Header/Header";
 import Feature from "./Feature";
 import Community from "./Community";
 import Card from "./Card";
