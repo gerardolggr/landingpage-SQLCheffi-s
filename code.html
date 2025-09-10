@@ -1,0 +1,129 @@
+<html><head>
+<meta charset="utf-8"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&amp;family=Rubik:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<title>SQL Cheffi's</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style type="text/tailwindcss">
+      :root {
+        --primary-color: #f26c0d;
+        --secondary-color: #4CAF50;
+      }
+      .font-pixel {
+        font-family: 'Press Start 2P', cursive;
+      }
+      .font-sans {
+        font-family: 'Rubik', sans-serif;
+      }
+      .btn {
+        @apply px-6 py-3 text-lg font-bold text-white rounded-lg transition-all duration-300;
+      }
+      .btn-primary {
+        @apply bg-[var(--primary-color)] hover:bg-orange-400 transform hover:scale-105;
+      }
+      .btn-secondary {
+        @apply bg-[var(--secondary-color)] hover:bg-green-400 transform hover:scale-105;
+      }
+      .pixel-border {
+        border-style: solid;
+        border-width: 4px;
+        border-image-slice: 2;
+        border-image-width: 2;
+        border-image-repeat: stretch;
+        border-image-source: url('data:image/svg+xml;utf8,<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="8px" height="8px" viewBox="0 0 8 8"><path fill="%23FFFFFF" d="M0,0 v8 h1 v-7 h6 v-1 z" /><path fill="%23FFFFFF" d="M7,1 v6 h1 v-7 z M1,7 h6 v1 h-7 z" /></svg>');
+        border-image-outset: 2;
+        position: relative;
+        background: #231810;
+        padding: 1rem;
+      }
+    </style>
+</head>
+<body class="bg-[#1a110a] text-white font-sans">
+<div class="relative min-h-screen flex flex-col overflow-x-hidden">
+<section class="relative h-screen flex items-center justify-center text-center bg-cover bg-center" style='background-image: linear-gradient(rgba(0, 0, 0, 0.5) 0%, rgba(0, 0, 0, 0.7) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuDRem8w3UBaGiwM7vO3cGcbO_I45iKaCYVtGFMbJkzaQul5MVrjre56jgcaiprA5Um-ooXwLm3x6CAE0mqQZ5nmdQjQlxTeq4N3kofBfryYNUBusEQIFpPjMltmG_Gs55BU4i7oCHVfLv-aqV8kn4lF3S3MJBXXdKLYGYNGIpjeHm1PvpQqLOW1lCrpYmQxjUxkqFsftdFBTa5Uzz8IZG1-o8Fr1IdldXf_EPUGYJDPyxWBJDt7IpAMgYwSMUPLC_qL22SSBNjDvnI");'>
+<div class="z-10 px-4">
+<h1 class="font-pixel text-4xl md:text-6xl text-white drop-shadow-[0_4px_4px_rgba(0,0,0,0.7)]">Aprende a pensar en SQL, no solo a escribirlo.</h1>
+<p class="mt-4 text-lg md:text-2xl text-gray-200 max-w-3xl mx-auto">Domina el lenguaje de datos mientras juegas en una aventura culinaria con gatos.</p>
+<div class="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
+<button class="btn btn-primary">Descargar ahora</button>
+<button class="btn btn-secondary">Ver novedades</button>
+</div>
+</div>
+</section>
+<main class="flex-grow">
+<section class="py-20 bg-[#231810]">
+<div class="container mx-auto px-4">
+<h2 class="font-pixel text-3xl md:text-4xl text-center mb-12">¿Por qué SQL Cheffi’s?</h2>
+<div class="grid md:grid-cols-3 gap-8 text-center">
+<div class="pixel-border">
+<img alt="Database Icon" class="mx-auto mb-4 h-16 w-16" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZxn777tl_HjWMQuzQoCjrNdKcO4We5mUNeuajd-e0CDtloBjXKLbK48sPVGu0G3gs8XhJdRhOL1RMTV4dX1h8qcTnngUdoWcX31xUb77gpZLGUO9JK4qZ5KKqiBHY8yoIhs_2dklQhrDuXAJ8E8eyfRHqxk7lOyl_f2Or0lfHBr_EE2U7DQxD7lDa9TVVCFeyJKoaF6bUT12iI6K4PDqQU4_fbHADRnEhgjjET07VYEuz8L96t8OXvTfOH1e4DlVin2tlaSF2SNY"/>
+<h3 class="font-pixel text-xl mb-2 text-[var(--primary-color)]">Más allá de la sintaxis</h3>
+<p class="text-gray-300">Ve más allá de memorizar comandos. Entiende la lógica detrás de las consultas SQL.</p>
+</div>
+<div class="pixel-border">
+<img alt="Controller Icon" class="mx-auto mb-4 h-16 w-16" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBXz2DG1jiVNT1OzeQZ3Y35lp_Um5BM4D9SRpan23b1G0F0xqHGv4SqEGQigeORpLDfQ7xA_aW_g2edmjqUCXVeIiNtbrwScH0GuDsNSRswU-6dO1gVhdl4shQRX9A4zSfQpnOheXj_BYFtMHPt3pC7ukzhd7CulIWLmhufnzLtlixxXai5JqOaQnck9sD35t6TSSYzIOC6yJMcVI2bDTo_WC_rh-op7yznCXXnOBahxh8fiOE4FKV7QEqJSBD4ooYFaLVHk0Tkh-0"/>
+<h3 class="font-pixel text-xl mb-2 text-[var(--primary-color)]">Aprendizaje activo</h3>
+<p class="text-gray-300">Aprende haciendo. Resuelve problemas del mundo real en un entorno divertido e interactivo.</p>
+</div>
+<div class="pixel-border">
+<img alt="Story Book Icon" class="mx-auto mb-4 h-16 w-16" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAfPNeTwzSZDhgw-4crsQdY1o3_v_RGIkX8UwLHYmfMC4utkzthmdCSiReuo5NWojH-agtyJvbR8I93wzRRUaZdq7YDpsxs3Kx1K2hhnerioEUsWVo9130ZDfDVr9xC767Ki0-8Ugu-DUY-dpgpKx1GndzKx54VMpQLcEq7fAph9_VbCWkAu1A-PbxK-hYvNrpb0rqESyeXpRC1NmdcHEd1tAB06cxzPe7f9xxc2-OWl_3atnVIb3vV85FYGVocimWOdrU4vigrr8Q"/>
+<h3 class="font-pixel text-xl mb-2 text-[var(--primary-color)]">La narrativa es la clave</h3>
+<p class="text-gray-300">Involúcrate con una historia cautivadora que convierte el aprendizaje de SQL en una aventura.</p>
+</div>
+</div>
+</div>
+</section>
+<section class="py-20 bg-[#1a110a]">
+<div class="container mx-auto px-4">
+<h2 class="font-pixel text-3xl md:text-4xl text-center mb-12">Explora Cat City</h2>
+<div class="grid md:grid-cols-3 gap-4">
+<div class="aspect-square bg-cover bg-center rounded-lg border-4 border-white shadow-lg" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCdsrT6xNnaP3UpAbd7Ja2s-ILHnlOIQeHs9XQUgRQ0gO9JCOAw6bTYB4E9fgSFpNaQzJypbUnsUOeaM3KahKAjce1TIp4b5s7bGHfi55jsLtPXcr5dFSt61e-JHQjT486Jcr69zUHL4gTY3uBXeM5nfmJGZkXKD1WyMmfrrY1zu4kztii8-EPCTBZozJZGnCOk1sxIrQqhpgZDNenMhq5hZLJt6e6HEpgdgS_OQMVj9xdqWnNHGz1oV6GsF0qw8JMH4NarIJXotGA");'></div>
+<div class="aspect-square bg-cover bg-center rounded-lg border-4 border-white shadow-lg" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBsGLUbdInm6iGRLGvdXc_fxFF-2kBFO7PtJuVh6VNU0DYHj3lzWmMfRpknY42fp0ogd3T9wWSl14WmrgW4kVLUnqo4g5MYKbJht4dQj6SU_yjpN6x6Jc4EJDQt4xwq4vdAc_rdKNrPZLJmvUo4teM96GKTCYAsXrMk-N-A9fqhjFeZzp12KL0FtK5btstfHP2wCIr0Pk58HWt33MVzmSLNuciRqZPMFnFwKxLQGgW1jrSEFF3wjlP1r06KW_aLdZN0vVDKrmW3aCU");'></div>
+<div class="aspect-square bg-cover bg-center rounded-lg border-4 border-white shadow-lg" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD2PJeocS0UjoJwGBDoMjigf2B_0eugE72Zx8yt8s7JjDoKgO_8a_RcmspY60OFqZ0O1zqnO17YNh8iZidJeCjewbEPZ9DFp3G_Ji6smp0VvpHaG8yyal6V-I9G59Emgj8VUOSFGczo_htLKnxbAVP6uWhaaqPT8b9pcx6rzWgMNTQt8zmCYINXNz2gIISFNL6zLjydMLM7LBd4H6zu9wq9sbEjY1KFdMVg9LxTRNMhpS4RIQS6R5khJuLSKE-2uhlynIL35zgqeW8");'></div>
+</div>
+</div>
+</section>
+<section class="py-20 bg-[#231810]">
+<div class="container mx-auto px-4 text-center">
+<h2 class="font-pixel text-3xl md:text-4xl mb-4">Nuestra Visión</h2>
+<p class="text-lg text-[var(--secondary-color)] mb-4">Empoderando a una nueva generación de analistas.</p>
+<p class="text-gray-300 max-w-3xl mx-auto mb-8">SQL Cheffi’s democratiza el aprendizaje de datos, haciéndolo accesible y divertido para todos.</p>
+<div class="flex justify-center">
+<div class="w-full max-w-4xl aspect-video rounded-lg shadow-2xl overflow-hidden border-4 border-gray-600">
+<img alt="Game Mockup" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBRaHyev_6LU9zkQBqnnOiXNity14NKkXF1Z_S9aCDSpZSoDwu2z4krtIE8yJ2VF7rMiBFfxxjxuC7cDWHtIR_cZ6NNL9Tl-HkqjGzVr6cRyeG1gGJ6gTdjZOeMXF9EKsazX-CUU8mfSdLxuJxo9vzIU4gYjQGmHDa9aIjcwi9aNXGstJDz0FxkYSdaasz0GEj2A4QC7L_Tmhizl1EIhXatV9V6Oq0ZXocVQI4aKudgFSMUEHRMFWYTadCPWroeMjAo75HkXNeqiu4"/>
+</div>
+</div>
+</div>
+</section>
+<section class="py-20 bg-[#1a110a] text-center">
+<div class="container mx-auto px-4">
+<h2 class="font-pixel text-3xl md:text-4xl max-w-3xl mx-auto mb-8">Transforma tu forma de aprender datos con SQL Cheffi’s.</h2>
+<button class="btn btn-primary text-2xl px-10 py-5">¡Descargar Gratis!</button>
+</div>
+</section>
+</main>
+<footer class="bg-[#231810] py-8">
+<div class="container mx-auto px-4 text-center text-gray-400">
+<div class="flex justify-center items-center mb-4">
+<img alt="SQL Cheffi's Logo" class="h-12 w-12 mr-2" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB8Ns_Rk1y-FIXzKGQmifT1ccaMT_INkjuTt6F8GWQ2jS_uIPzzeUp_4u9wzwKjHqm9O_FgIMnFEmMYEKr1kL7ahDBVXwbIORFghS6gN3gMwZ9N2pRmmkKJvpmxqfGT_dSSyUeFtFMIyD1spaxw9i2o6Lc6-d1m-D7-aBXABiaoGuPsSh3gcGoQskmitVCtEEZobCUq7ZlgE7qAOVTmzqU1G8DvamusXbWTNtRF5SGZcSm3YGsKUqLgMD8N0_SJ2FxX8lmqHV_7Hjc"/>
+<p class="font-pixel text-xl">SQL Cheffi's</p>
+</div>
+<div class="flex justify-center gap-6 mb-4">
+<a class="hover:text-white" href="#"><svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M247.39,68.94A8,8,0,0,0,240,64H209.57A48.66,48.66,0,0,0,168.1,40a46.91,46.91,0,0,0-33.75,13.7A47.9,47.9,0,0,0,120,88v6.09C79.74,83.47,46.81,50.72,46.46,50.37a8,8,0,0,0-13.65,4.92c-4.31,47.79,9.57,79.77,22,98.18a110.93,110.93,0,0,0,21.88,24.2c-15.23,17.53-39.21,26.74-39.47,26.84a8,8,0,0,0-3.85,11.93c.75,1.12,3.75,5.05,11.08,8.72C53.51,229.7,65.48,232,80,232c70.67,0,129.72-54.42,135.75-124.44l29.91-29.9A8,8,0,0,0,247.39,68.94Zm-45,29.41a8,8,0,0,0-2.32,5.14C196,166.58,143.28,216,80,216c-10.56,0-18-1.4-23.22-3.08,11.51-6.25,27.56-17,37.88-32.48A8,8,0,0,0,92,169.08c-.47-.27-43.91-26.34-44-96,16,13,45.25,33.17,78.67,38.79A8,8,0,0,0,136,104V88a32,32,0,0,1,9.6-22.92A30.94,30.94,0,0,1,167.9,56c12.66.16,24.49,7.88,29.44,19.21A8,8,0,0,0,204.67,80h16Z"></path>
+</svg></a>
+<a class="hover:text-white" href="#"><svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M128,80a48,48,0,1,0,48,48A48.05,48.05,0,0,0,128,80Zm0,80a32,32,0,1,1,32-32A32,32,0,0,1,128,160ZM176,24H80A56.06,56.06,0,0,0,24,80v96a56.06,56.06,0,0,0,56,56h96a56.06,56.06,0,0,0,56-56V80A56.06,56.06,0,0,0,176,24Zm40,152a40,40,0,0,1-40,40H80a40,40,0,0,1-40-40V80A40,40,0,0,1,80,40h96a40,40,0,0,1,40,40ZM192,76a12,12,0,1,1-12-12A12,12,0,0,1,192,76Z"></path>
+</svg></a>
+<a class="hover:text-white" href="#"><svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm8,191.63V152h24a8,8,0,0,0,0-16H136V112a16,16,0,0,1,16-16h16a8,8,0,0,0,0-16H152a32,32,0,0,0-32,32v24H96a8,8,0,0,0,0,16h24v63.63a88,88,0,1,1,16,0Z"></path>
+</svg></a>
+</div>
+<p>Un proyecto de <a class="text-[var(--primary-color)] hover:underline" href="#">Hackrush</a></p>
+</div>
+</footer>
+</div>
+
+</body></html>
