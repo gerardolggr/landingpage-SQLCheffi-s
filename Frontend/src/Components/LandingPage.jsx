@@ -5,6 +5,7 @@ import Community from "./Community";
 import Card from "./Card";
 import GameWorld from "./GameWorld";
 import Vision from "./Vision";
+import Footer from "./Footer";
 
 function LandingPage() {
   return (
@@ -15,6 +16,7 @@ function LandingPage() {
       <Card></Card>
       <GameWorld></GameWorld>
       <Vision></Vision>
+      <Footer></Footer>
     </>
   );
 }
