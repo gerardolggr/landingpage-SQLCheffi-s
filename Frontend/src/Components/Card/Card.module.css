@@ -1,0 +1,69 @@
+/*
+ * Contenedor de las tarjetas
+ * El "row" de Bootstrap ya maneja la disposición
+ */
+.row {
+  margin: 0 -15px; /* Ajuste para el espaciado entre las columnas */
+  padding: 20px 0; /* Espacio arriba y abajo */
+}
+
+/*
+ * Tarjeta individual
+ * Aplicamos estilos al contenedor de la tarjeta
+ */
+.card {
+  background-color: #31333b; /* Color de fondo oscuro para un look moderno */
+  color: #fff; /* Texto blanco para contrastar */
+  border: none; /* Quitamos el borde por defecto de Bootstrap */
+  border-radius: 15px; /* Bordes redondeados para un diseño suave */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* Sombra sutil para profundidad */
+  transition: transform 0.3s ease, box-shadow 0.3s ease; /* Transición para efectos de animación */
+  flex-basis: 300px;
+}
+
+/*
+ * Efecto de hover (al pasar el mouse)
+ * La tarjeta se eleva y la sombra se intensifica
+ */
+.card:hover {
+  transform: translateY(-5px); /* Se mueve un poco hacia arriba */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3); /* La sombra se hace más pronunciada */
+}
+
+/*
+ * Cuerpo de la tarjeta
+ * Para el padding interno
+ */
+.cardBody {
+  padding: 30px; /* Espaciado interno generoso */
+}
+
+/*
+ * Título de la tarjeta
+ */
+.cardTitle {
+  font-size: 1.5rem; /* Tamaño de fuente más grande */
+  font-weight: bold; /* Título en negritas */
+  margin-bottom: 15px; /* Espacio debajo del título */
+}
+
+/*
+ * Texto de la tarjeta
+ */
+.cardText {
+  font-size: 1rem;
+  line-height: 1.6; /* Espaciado entre líneas para mejor lectura */
+  color: #ccc; /* Un gris claro para el texto secundario */
+}
+
+/*
+ * Media Queries
+ * Ajustes para dispositivos con pantallas más pequeñas
+ */
+@media (max-width: 576px) {
+  /* En pantallas muy pequeñas, las columnas se apilan.
+     Agregamos un margen para separarlas */
+  .col-sm-6 {
+    margin-bottom: 20px;
+  }
+}

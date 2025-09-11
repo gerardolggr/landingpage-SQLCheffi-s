@@ -1,0 +1,6 @@
+.cardSection {
+  display: flex; /* Convierte el contenedor en un contenedor Flexbox */
+  justify-content: center; /* Centra las tarjetas horizontalmente */
+  gap: 20px; /* Agrega un espacio entre las tarjetas */
+  padding: 20px 0;
+}
