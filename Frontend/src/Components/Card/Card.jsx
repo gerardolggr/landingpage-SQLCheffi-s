@@ -1,6 +1,7 @@
 import React from "react";
 import styles from "./Card.module.css";
 
+//Componente card reutilizable
 function Card({ title, text }) {
   return (
     <div className={styles.card}>

@@ -14,6 +14,8 @@ function LandingPage() {
       <Header></Header>
       <Feature></Feature>
       <Community></Community>
+
+      {/*Sección Card props*/}
       <div className={styles.cardSection}>
         <Card
           title="Más alla de la sintaxis"
