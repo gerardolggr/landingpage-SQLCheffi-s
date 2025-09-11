@@ -1,0 +1,43 @@
+.imgBanner {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.featH1 {
+  margin: 25px;
+}
+
+.contentFeat {
+  display: flex;
+  justify-content: space-around;
+  margin: 30px;
+}
+
+.contentFeat p {
+  margin: 0;
+  width: 60%;
+  font-size: 25px;
+}
+
+.buttons {
+  display: contents;
+}
+
+#buttonDownload {
+  background-color: #ff8c00;
+  border-radius: 10px;
+  padding: 15px;
+  border: none;
+}
+
+#buttonNews {
+  background-color: #a1c935;
+  border-radius: 10px;
+  padding: 15px;
+  border: none;
+}
+
+.links {
+  text-decoration: none;
+  color: #ffff;
+}
