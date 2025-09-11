@@ -3,9 +3,9 @@ import Header from "./Header/Header";
 import Feature from "./Feature/Feature";
 import Community from "./Community/Community";
 import Card from "./Card/Card";
-import GameWorld from "./GameWorld";
-import Vision from "./Vision";
-import Footer from "./Footer";
+import GameWorld from "./GameWorld/GameWorld";
+import Vision from "./Vision/Vision";
+import Footer from "./Footer/Footer";
 import styles from "./LandingPage.module.css";
 
 function LandingPage() {

@@ -1,5 +1,5 @@
 import React from "react";
-import plataform from "./assets/plataform.png";
+import plataform from "./plataform.png";
 
 function Vision() {
   return (
