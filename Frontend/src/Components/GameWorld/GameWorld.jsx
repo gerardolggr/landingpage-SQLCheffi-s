@@ -22,7 +22,7 @@ function GameWorld() {
         <div className={styles.item}>
           <img src={cats} className={styles.cardImage} alt="" />
           <div className={styles.cardBody}>
-            <p className={styles.cardText}>Restaurante SQL Cheffi's</p>
+            <p className={styles.cardText}>Variedad de michis</p>
           </div>
         </div>
 
@@ -30,7 +30,7 @@ function GameWorld() {
         <div className={styles.item}>
           <img src={map} className={styles.cardImage} alt="" />
           <div className={styles.cardBody}>
-            <p className={styles.cardText}>Restaurante SQL Cheffi's</p>
+            <p className={styles.cardText}>Mini mapa</p>
           </div>
         </div>
       </div>
