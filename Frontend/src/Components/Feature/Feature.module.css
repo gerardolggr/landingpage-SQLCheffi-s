@@ -30,11 +30,21 @@
   border: none;
 }
 
+#buttonDownload:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px #ff9523;
+}
+
 #buttonNews {
   background-color: #a1c935;
   border-radius: 10px;
   padding: 15px;
   border: none;
+}
+
+#buttonNews:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px #cdf55f;
 }
 
 .links {
